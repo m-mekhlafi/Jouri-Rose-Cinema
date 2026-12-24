@@ -1,5 +1,6 @@
 # Jouri Rose — Real-Time 3D Cinema Engine
 
+n![Jouri Rose Preview](assets/preview.png)
 A procedural 3D botanical Damask (Jouri) Rose cinema experience written in Python, featuring both a **1080p OpenGL/GLSL GPU renderer** and a **TrueColor Unicode terminal renderer**, paired with a synthesized dark-cinematic orchestral soundtrack.
 
 ## Features
